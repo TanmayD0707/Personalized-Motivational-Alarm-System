@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Motivational Alarm</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>⏰ Smart Motivational Alarm</h1>
+        <p>Wake up with motivation every morning 🚀</p>
+
+        <!-- Alarm Time Section -->
+        <div class="section">
+            <label>Set Alarm Time</label><br>
+            <input type="time" id="alarmTime">
+        </div>
+
+        <!-- Alarm Duration Section -->
+        <div class="section">
+            <label>Alarm Duration</label><br>
+
+            <select id="alarmDuration">
+                <option value="1">1 Minute</option>
+                <option value="2">2 Minutes</option>
+                <option value="3" selected>3 Minutes</option>
+                <option value="5">5 Minutes</option>
+                <option value="10">10 Minutes</option>
+            </select>
+        </div>
+
+        <!-- Motivation Selection -->
+        <div class="section">
+
+            <label>Select Motivation Audios</label>
+
+            <div class="motivation-options">
+
+                <label>
+                    <input
+                        type="checkbox"
+                        class="motivationCheck"
+                        value="0"
+                        checked>
+                    Motivation 1
+                </label>
+
+                <label>
+                    <input
+                        type="checkbox"
+                        class="motivationCheck"
+                        value="1"
+                        checked>
+                    Motivation 2
+                </label>
+
+                <label>
+                    <input
+                        type="checkbox"
+                        class="motivationCheck"
+                        value="2"
+                        checked>
+                    Motivation 3
+                </label>
+
+            </div>
+
+        </div>
+
+        <!-- Upload Custom Audios -->
+        <div class="section">
+
+            <label>Upload Custom Motivation Audios</label>
+
+            <br><br>
+
+            <input
+                type="file"
+                id="customAudio"
+                multiple
+                accept="audio/*">
+
+            <p class="hint">
+                Hold Ctrl and select multiple MP3 files
+            </p>
+
+        </div>
+
+        <!-- Uploaded Audio List -->
+        <div class="section">
+            <h3>Uploaded Audios</h3>
+            <ul id="uploadedAudioList"></ul>
+        </div>
+
+        <!-- Alarm Button -->
+        <div class="section">
+            <button id="setAlarmBtn">
+                Set Alarm
+            </button>
+        </div>
+
+        <!-- Status -->
+        <div class="section">
+            <p id="statusMessage"></p>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
